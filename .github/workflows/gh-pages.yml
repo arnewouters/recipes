@@ -20,10 +20,11 @@ jobs:
           sudo install -m 755 cook /usr/local/bin/cook
 
       - name: Build site
-        run: cook build web --base-url /recipes/ --repo-url "https://github.com/${{ github.repository }}"
+        run: cook build web --base-url / --repo-url "https://github.com/${{ github.repository }}"
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./_site
+          cname: recipes.awouters.dev
