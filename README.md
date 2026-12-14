@@ -1,8 +1,8 @@
-# Recipes
+# 🍽️  Recipes
 
 A collection of recipes written in [Cooklang](https://cooklang.org/docs/), a plain-text markup language for recipes. Each recipe is a `.cook` file that marks up ingredients, cookware and timers inline, so it stays easy to read and can still be parsed by tools.
 
-## Installing the CLI
+## 🛠️  Installing the CLI
 
 Recipes can be viewed and managed with [CookCLI](https://cooklang.org/cli/):
 
@@ -10,7 +10,7 @@ Recipes can be viewed and managed with [CookCLI](https://cooklang.org/cli/):
 brew install cooklang/tap/cookcli
 ```
 
-## Basic commands
+## 📖 Basic commands
 
 ```sh
 # Show a recipe with its ingredients and steps
