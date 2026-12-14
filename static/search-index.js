@@ -1,1 +1,1 @@
-window.__SEARCH_INDEX__ = [{"title":"Biscoff Tiramisu","path":"recipe/desserts/Biscoff Tiramisu.html","tags":["dessert","no-bake","biscoff"],"ingredients":["strong coffee","amaretto","eggs","sugar","sugar","mascarpone","Biscoff biscuits","cocoa powder"]}];
+window.__SEARCH_INDEX__ = [{"title":"Biscoff Tiramisu","path":"recipe/desserts/biscoff_tiramisu.html","tags":["dessert","no-bake","biscoff"],"ingredients":["strong coffee","amaretto","eggs","sugar","sugar","mascarpone","Biscoff biscuits","cocoa powder"]}];
