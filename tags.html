@@ -351,14 +351,37 @@
     <div class="mb-8">
         <h1 class="text-display font-bold text-text">Tags</h1>
         
-        <p class="text-sm text-muted mt-1">6 tags</p>
+        <p class="text-sm text-muted mt-1">8 tags</p>
         
     </div>
 
     
 
     
+    <h2 class="text-title font-bold text-text mb-4">Popular</h2>
+    
     <ul id="tag-collections" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+        
+        <li class="flex">
+            <a href="/tag/chicken.html" class="collection-card" data-tag="chicken">
+                
+                <div class="tag-mosaic" data-count="2" aria-hidden="true">
+                    
+                    <img src="/api/static/mains/gochujang_chicken_pasta.jpg" alt="" loading="lazy">
+                    
+                    <img src="/api/static/mains/vol_au_vent.jpg" alt="" loading="lazy">
+                    
+                </div>
+                
+                <div class="p-5">
+                    
+                    <h3 class="recipe-card-title mb-0">#chicken</h3>
+                    
+                    <p class="text-sm text-faint mb-2">2 recipes</p>
+                    <p class="collection-recipes">Gochujang Chicken Pasta · Vol-au-vent</p>
+                </div>
+            </a>
+        </li>
         
         <li class="flex">
             <a href="/tag/biscoff.html" class="collection-card" data-tag="biscoff">
@@ -371,29 +394,10 @@
                 
                 <div class="p-5">
                     
-                    <h2 class="recipe-card-title mb-0">#biscoff</h2>
+                    <h3 class="recipe-card-title mb-0">#biscoff</h3>
                     
                     <p class="text-sm text-faint mb-2">1 recipe</p>
                     <p class="collection-recipes">Biscoff Tiramisu</p>
-                </div>
-            </a>
-        </li>
-        
-        <li class="flex">
-            <a href="/tag/chicken.html" class="collection-card" data-tag="chicken">
-                
-                <div class="tag-mosaic" data-count="1" aria-hidden="true">
-                    
-                    <img src="/api/static/mains/gochujang_chicken_pasta.jpg" alt="" loading="lazy">
-                    
-                </div>
-                
-                <div class="p-5">
-                    
-                    <h2 class="recipe-card-title mb-0">#chicken</h2>
-                    
-                    <p class="text-sm text-faint mb-2">1 recipe</p>
-                    <p class="collection-recipes">Gochujang Chicken Pasta</p>
                 </div>
             </a>
         </li>
@@ -409,7 +413,7 @@
                 
                 <div class="p-5">
                     
-                    <h2 class="recipe-card-title mb-0">#dessert</h2>
+                    <h3 class="recipe-card-title mb-0">#dessert</h3>
                     
                     <p class="text-sm text-faint mb-2">1 recipe</p>
                     <p class="collection-recipes">Biscoff Tiramisu</p>
@@ -428,7 +432,7 @@
                 
                 <div class="p-5">
                     
-                    <h2 class="recipe-card-title mb-0">#gochujang</h2>
+                    <h3 class="recipe-card-title mb-0">#gochujang</h3>
                     
                     <p class="text-sm text-faint mb-2">1 recipe</p>
                     <p class="collection-recipes">Gochujang Chicken Pasta</p>
@@ -437,45 +441,230 @@
         </li>
         
         <li class="flex">
-            <a href="/tag/no-bake.html" class="collection-card" data-tag="no-bake">
+            <a href="/tag/meatballs.html" class="collection-card" data-tag="meatballs">
                 
                 <div class="tag-mosaic" data-count="1" aria-hidden="true">
                     
-                    <img src="/api/static/desserts/biscoff_tiramisu.jpg" alt="" loading="lazy">
+                    <img src="/api/static/mains/vol_au_vent.jpg" alt="" loading="lazy">
                     
                 </div>
                 
                 <div class="p-5">
                     
-                    <h2 class="recipe-card-title mb-0">#no-bake</h2>
+                    <h3 class="recipe-card-title mb-0">#meatballs</h3>
                     
                     <p class="text-sm text-faint mb-2">1 recipe</p>
-                    <p class="collection-recipes">Biscoff Tiramisu</p>
+                    <p class="collection-recipes">Vol-au-vent</p>
                 </div>
             </a>
         </li>
         
         <li class="flex">
-            <a href="/tag/pasta.html" class="collection-card" data-tag="pasta">
+            <a href="/tag/mushrooms.html" class="collection-card" data-tag="mushrooms">
                 
                 <div class="tag-mosaic" data-count="1" aria-hidden="true">
                     
-                    <img src="/api/static/mains/gochujang_chicken_pasta.jpg" alt="" loading="lazy">
+                    <img src="/api/static/mains/vol_au_vent.jpg" alt="" loading="lazy">
                     
                 </div>
                 
                 <div class="p-5">
                     
-                    <h2 class="recipe-card-title mb-0">#pasta</h2>
+                    <h3 class="recipe-card-title mb-0">#mushrooms</h3>
                     
                     <p class="text-sm text-faint mb-2">1 recipe</p>
-                    <p class="collection-recipes">Gochujang Chicken Pasta</p>
+                    <p class="collection-recipes">Vol-au-vent</p>
                 </div>
             </a>
         </li>
         
     </ul>
 
+    
+    <section id="all-tags" aria-labelledby="all-tags-title">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <h2 id="all-tags-title" class="text-title font-bold text-text">All tags</h2>
+            <div class="flex flex-wrap items-center gap-2"><input type="search" id="tags-filter" autocomplete="off" hidden
+                       placeholder="Filter tags" aria-label="Filter tags"
+                       class="w-full sm:w-56 h-10 px-3 rounded-[var(--radius-control)] border border-line-strong bg-surface text-text focus:outline-none focus:border-accent">
+                <div id="tags-order" class="flex items-center gap-1" role="group" aria-label="Order" hidden>
+                    <button type="button" class="nav-pill active" data-order="name" aria-pressed="true">A–Z</button>
+                    <button type="button" class="nav-pill" data-order="count" aria-pressed="false">Most used</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="tags-list" class="space-y-3">
+            
+            <div class="tag-letter-row" data-letter="B">
+                <h3 class="tag-letter">B</h3>
+                <ul class="flex flex-wrap gap-2">
+                    
+                    <li data-name="biscoff">
+                        <a href="/tag/biscoff.html" class="metadata-pill tag-link gap-2">
+                            <span>#biscoff</span>
+                            <span class="text-faint tabular-nums">1</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            
+            <div class="tag-letter-row" data-letter="C">
+                <h3 class="tag-letter">C</h3>
+                <ul class="flex flex-wrap gap-2">
+                    
+                    <li data-name="chicken">
+                        <a href="/tag/chicken.html" class="metadata-pill tag-link gap-2">
+                            <span>#chicken</span>
+                            <span class="text-faint tabular-nums">2</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            
+            <div class="tag-letter-row" data-letter="D">
+                <h3 class="tag-letter">D</h3>
+                <ul class="flex flex-wrap gap-2">
+                    
+                    <li data-name="dessert">
+                        <a href="/tag/dessert.html" class="metadata-pill tag-link gap-2">
+                            <span>#dessert</span>
+                            <span class="text-faint tabular-nums">1</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            
+            <div class="tag-letter-row" data-letter="G">
+                <h3 class="tag-letter">G</h3>
+                <ul class="flex flex-wrap gap-2">
+                    
+                    <li data-name="gochujang">
+                        <a href="/tag/gochujang.html" class="metadata-pill tag-link gap-2">
+                            <span>#gochujang</span>
+                            <span class="text-faint tabular-nums">1</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            
+            <div class="tag-letter-row" data-letter="M">
+                <h3 class="tag-letter">M</h3>
+                <ul class="flex flex-wrap gap-2">
+                    
+                    <li data-name="meatballs">
+                        <a href="/tag/meatballs.html" class="metadata-pill tag-link gap-2">
+                            <span>#meatballs</span>
+                            <span class="text-faint tabular-nums">1</span>
+                        </a>
+                    </li>
+                    
+                    <li data-name="mushrooms">
+                        <a href="/tag/mushrooms.html" class="metadata-pill tag-link gap-2">
+                            <span>#mushrooms</span>
+                            <span class="text-faint tabular-nums">1</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            
+            <div class="tag-letter-row" data-letter="N">
+                <h3 class="tag-letter">N</h3>
+                <ul class="flex flex-wrap gap-2">
+                    
+                    <li data-name="no-bake">
+                        <a href="/tag/no-bake.html" class="metadata-pill tag-link gap-2">
+                            <span>#no-bake</span>
+                            <span class="text-faint tabular-nums">1</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            
+            <div class="tag-letter-row" data-letter="P">
+                <h3 class="tag-letter">P</h3>
+                <ul class="flex flex-wrap gap-2">
+                    
+                    <li data-name="pasta">
+                        <a href="/tag/pasta.html" class="metadata-pill tag-link gap-2">
+                            <span>#pasta</span>
+                            <span class="text-faint tabular-nums">1</span>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+            
+        </div>
+
+        <ul id="tags-by-count" class="flex flex-wrap gap-2" hidden>
+            
+            <li data-name="chicken">
+                <a href="/tag/chicken.html" class="metadata-pill tag-link gap-2">
+                    <span>#chicken</span>
+                    <span class="text-faint tabular-nums">2</span>
+                </a>
+            </li>
+            
+            <li data-name="biscoff">
+                <a href="/tag/biscoff.html" class="metadata-pill tag-link gap-2">
+                    <span>#biscoff</span>
+                    <span class="text-faint tabular-nums">1</span>
+                </a>
+            </li>
+            
+            <li data-name="dessert">
+                <a href="/tag/dessert.html" class="metadata-pill tag-link gap-2">
+                    <span>#dessert</span>
+                    <span class="text-faint tabular-nums">1</span>
+                </a>
+            </li>
+            
+            <li data-name="gochujang">
+                <a href="/tag/gochujang.html" class="metadata-pill tag-link gap-2">
+                    <span>#gochujang</span>
+                    <span class="text-faint tabular-nums">1</span>
+                </a>
+            </li>
+            
+            <li data-name="meatballs">
+                <a href="/tag/meatballs.html" class="metadata-pill tag-link gap-2">
+                    <span>#meatballs</span>
+                    <span class="text-faint tabular-nums">1</span>
+                </a>
+            </li>
+            
+            <li data-name="mushrooms">
+                <a href="/tag/mushrooms.html" class="metadata-pill tag-link gap-2">
+                    <span>#mushrooms</span>
+                    <span class="text-faint tabular-nums">1</span>
+                </a>
+            </li>
+            
+            <li data-name="no-bake">
+                <a href="/tag/no-bake.html" class="metadata-pill tag-link gap-2">
+                    <span>#no-bake</span>
+                    <span class="text-faint tabular-nums">1</span>
+                </a>
+            </li>
+            
+            <li data-name="pasta">
+                <a href="/tag/pasta.html" class="metadata-pill tag-link gap-2">
+                    <span>#pasta</span>
+                    <span class="text-faint tabular-nums">1</span>
+                </a>
+            </li>
+            
+        </ul>
+
+        <p id="tags-filter-empty" class="text-faint py-4" hidden>No tag matches this filter.</p>
+    </section>
     
 
     
@@ -544,6 +733,69 @@
     </script>
 
     
+
+<script>
+// Filtering the list of every tag by name, and ordering it A–Z (by letter)
+// or most used first. Both lists are in the page; this shows one.
+(function () {
+    const filter = document.getElementById('tags-filter');
+    const order = document.getElementById('tags-order');
+    const byName = document.getElementById('tags-list');
+    const byCount = document.getElementById('tags-by-count');
+    const empty = document.getElementById('tags-filter-empty');
+    if (!filter || !order || !byName || !byCount) return;
+    const STORE_KEY = 'tags-order';
+
+    let current = 'name';
+    try {
+        if (sessionStorage.getItem(STORE_KEY) === 'count') current = 'count';
+    } catch (e) {
+        // Private browsing: start A–Z.
+    }
+
+    // Case and accents aside, so "creme" finds "Crème".
+    const fold = text => text.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+    function apply() {
+        for (const button of order.querySelectorAll('[data-order]')) {
+            const on = button.dataset.order === current;
+            button.classList.toggle('active', on);
+            button.setAttribute('aria-pressed', on ? 'true' : 'false');
+        }
+        byName.hidden = current !== 'name';
+        byCount.hidden = current !== 'count';
+
+        const query = fold(filter.value.trim());
+        let any = false;
+        for (const item of document.querySelectorAll('#tags-list li, #tags-by-count li')) {
+            const match = !query || fold(item.dataset.name || '').includes(query);
+            item.hidden = !match;
+            if (match) any = true;
+        }
+        for (const row of byName.querySelectorAll('.tag-letter-row')) {
+            row.hidden = !row.querySelector('li:not([hidden])');
+        }
+        if (empty) empty.hidden = any;
+    }
+
+    for (const button of order.querySelectorAll('[data-order]')) {
+        button.addEventListener('click', () => {
+            current = button.dataset.order;
+            try {
+                sessionStorage.setItem(STORE_KEY, current);
+            } catch (e) {
+                // The order just does not survive navigation.
+            }
+            apply();
+        });
+    }
+    filter.addEventListener('input', apply);
+
+    filter.hidden = false;
+    order.hidden = false;
+    apply();
+})();
+</script>
 
 
 </body>
